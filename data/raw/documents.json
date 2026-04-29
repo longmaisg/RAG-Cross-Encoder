@@ -1,0 +1,122 @@
+[
+  {
+    "id": 0,
+    "title": "Transformer Architecture",
+    "text": "The transformer model uses self-attention to process sequences in parallel. It replaced recurrent networks in most NLP tasks. Encoders produce contextual embeddings while decoders generate output tokens.",
+    "topic": "ml"
+  },
+  {
+    "id": 1,
+    "title": "BM25 Retrieval",
+    "text": "BM25 is a bag-of-words ranking function used in search engines. It scores documents based on term frequency and inverse document frequency. BM25 outperforms TF-IDF on most information retrieval benchmarks.",
+    "topic": "ir"
+  },
+  {
+    "id": 2,
+    "title": "CRISPR Gene Editing",
+    "text": "CRISPR-Cas9 allows precise editing of DNA sequences in living cells. Scientists use guide RNA to direct the Cas9 enzyme to a target gene. It has major applications in treating genetic diseases.",
+    "topic": "biology"
+  },
+  {
+    "id": 3,
+    "title": "Gradient Descent Optimization",
+    "text": "Gradient descent minimizes a loss function by iteratively updating model weights. Stochastic gradient descent uses mini-batches for faster convergence. Adaptive optimizers like Adam adjust learning rates per parameter.",
+    "topic": "ml"
+  },
+  {
+    "id": 4,
+    "title": "Vector Databases",
+    "text": "Vector databases store high-dimensional embeddings and support approximate nearest-neighbor search. They are central to semantic search and retrieval-augmented generation systems. FAISS and Pinecone are popular implementations.",
+    "topic": "ir"
+  },
+  {
+    "id": 5,
+    "title": "Mediterranean Diet",
+    "text": "The Mediterranean diet emphasizes olive oil, vegetables, legumes, and fish. Studies link it to reduced cardiovascular disease and improved longevity. Red meat and processed foods are consumed sparingly.",
+    "topic": "health"
+  },
+  {
+    "id": 6,
+    "title": "Photosynthesis",
+    "text": "Photosynthesis converts sunlight, water, and carbon dioxide into glucose and oxygen. It occurs in the chloroplasts of plant cells via the Calvin cycle. It is the primary energy source for most ecosystems.",
+    "topic": "biology"
+  },
+  {
+    "id": 7,
+    "title": "Cross-Encoder Reranking",
+    "text": "Cross-encoders jointly encode a query and document to produce a relevance score. Unlike bi-encoders, they compare query and document together rather than separately. They are slower but more accurate for reranking top-k candidates.",
+    "topic": "ir"
+  },
+  {
+    "id": 8,
+    "title": "Sleep and Cognition",
+    "text": "Sleep consolidates memories by transferring information from short-term to long-term storage. Chronic sleep deprivation impairs attention, decision-making, and reaction time. Adults need seven to nine hours of sleep per night.",
+    "topic": "health"
+  },
+  {
+    "id": 9,
+    "title": "LoRA Fine-Tuning",
+    "text": "Low-Rank Adaptation (LoRA) fine-tunes large models by injecting trainable low-rank matrices into attention layers. It reduces trainable parameters by orders of magnitude compared to full fine-tuning. LoRA is widely used to adapt LLMs to domain-specific tasks.",
+    "topic": "ml"
+  },
+  {
+    "id": 10,
+    "title": "Black Holes",
+    "text": "A black hole is a region of spacetime where gravity is so strong that nothing, not even light, can escape. They form when massive stars collapse at the end of their life cycle. The boundary surrounding a black hole is called the event horizon.",
+    "topic": "physics"
+  },
+  {
+    "id": 11,
+    "title": "Supply Chain Management",
+    "text": "Supply chain management coordinates the flow of goods, information, and finances from raw materials to end consumers. Disruptions like pandemics or geopolitical events can cause cascading shortages. Just-in-time inventory reduces waste but increases fragility.",
+    "topic": "business"
+  },
+  {
+    "id": 12,
+    "title": "Dense Passage Retrieval",
+    "text": "Dense retrieval encodes queries and documents into dense vectors using dual-encoder models. At query time, approximate nearest-neighbor search finds the most similar document vectors. DPR outperforms BM25 on open-domain question answering tasks.",
+    "topic": "ir"
+  },
+  {
+    "id": 13,
+    "title": "Antibiotic Resistance",
+    "text": "Antibiotic resistance occurs when bacteria evolve mechanisms to survive drug treatment. Overuse of antibiotics in medicine and agriculture accelerates this process. Resistant infections kill hundreds of thousands of people each year globally.",
+    "topic": "health"
+  },
+  {
+    "id": 14,
+    "title": "Quantum Computing",
+    "text": "Quantum computers use qubits that can exist in superposition of 0 and 1 simultaneously. Quantum entanglement allows qubits to be correlated in ways impossible for classical bits. Quantum algorithms can solve certain problems exponentially faster than classical computers.",
+    "topic": "physics"
+  },
+  {
+    "id": 15,
+    "title": "Deforestation and Climate",
+    "text": "Deforestation releases stored carbon dioxide into the atmosphere, accelerating climate change. Tropical forests like the Amazon act as carbon sinks and regulate regional rainfall. Reforestation and sustainable logging are key mitigation strategies.",
+    "topic": "environment"
+  },
+  {
+    "id": 16,
+    "title": "Attention Is All You Need",
+    "text": "The seminal 2017 paper introduced the transformer architecture based entirely on attention mechanisms. It eliminated recurrence and convolution from sequence modeling. The model achieved state-of-the-art results on machine translation benchmarks.",
+    "topic": "ml"
+  },
+  {
+    "id": 17,
+    "title": "Ocean Acidification",
+    "text": "Oceans absorb about 30 percent of atmospheric CO2, which reacts with seawater to form carbonic acid. Rising acidity dissolves the calcium carbonate shells of marine organisms like corals and mollusks. This threatens marine biodiversity and fisheries worldwide.",
+    "topic": "environment"
+  },
+  {
+    "id": 18,
+    "title": "Embedding Models",
+    "text": "Embedding models map text into dense vectors that capture semantic meaning. Similar texts are placed close together in the embedding space. Sentence transformers like SBERT are commonly used for sentence-level embeddings in retrieval tasks.",
+    "topic": "ir"
+  },
+  {
+    "id": 19,
+    "title": "Gut Microbiome",
+    "text": "The gut microbiome consists of trillions of microorganisms living in the human digestive tract. It plays a role in digestion, immune function, and even mood regulation via the gut-brain axis. Diet and antibiotic use significantly shape microbiome composition.",
+    "topic": "health"
+  }
+]

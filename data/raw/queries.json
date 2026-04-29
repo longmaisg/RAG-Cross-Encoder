@@ -1,0 +1,148 @@
+[
+  {
+    "id": 0,
+    "text": "how does BM25 rank documents",
+    "relevant_doc_ids": [
+      1
+    ]
+  },
+  {
+    "id": 1,
+    "text": "what is the attention mechanism in transformers",
+    "relevant_doc_ids": [
+      0,
+      16
+    ]
+  },
+  {
+    "id": 2,
+    "text": "how to fine-tune a large language model efficiently",
+    "relevant_doc_ids": [
+      9
+    ]
+  },
+  {
+    "id": 3,
+    "text": "semantic search with vector embeddings",
+    "relevant_doc_ids": [
+      4,
+      12,
+      18
+    ]
+  },
+  {
+    "id": 4,
+    "text": "difference between cross-encoder and bi-encoder retrieval",
+    "relevant_doc_ids": [
+      7,
+      12
+    ]
+  },
+  {
+    "id": 5,
+    "text": "gene editing using RNA guide sequences",
+    "relevant_doc_ids": [
+      2
+    ]
+  },
+  {
+    "id": 6,
+    "text": "how plants convert sunlight to energy",
+    "relevant_doc_ids": [
+      6
+    ]
+  },
+  {
+    "id": 7,
+    "text": "diet that reduces heart disease risk",
+    "relevant_doc_ids": [
+      5
+    ]
+  },
+  {
+    "id": 8,
+    "text": "effect of poor sleep on memory and cognition",
+    "relevant_doc_ids": [
+      8
+    ]
+  },
+  {
+    "id": 9,
+    "text": "optimizing neural network training with adaptive methods",
+    "relevant_doc_ids": [
+      3
+    ]
+  },
+  {
+    "id": 10,
+    "text": "what happens at the event horizon of a black hole",
+    "relevant_doc_ids": [
+      10
+    ]
+  },
+  {
+    "id": 11,
+    "text": "why supply chains fail during global crises",
+    "relevant_doc_ids": [
+      11
+    ]
+  },
+  {
+    "id": 12,
+    "text": "antibiotic overuse and drug-resistant bacteria",
+    "relevant_doc_ids": [
+      13
+    ]
+  },
+  {
+    "id": 13,
+    "text": "how qubits differ from classical bits",
+    "relevant_doc_ids": [
+      14
+    ]
+  },
+  {
+    "id": 14,
+    "text": "impact of deforestation on carbon emissions",
+    "relevant_doc_ids": [
+      15
+    ]
+  },
+  {
+    "id": 15,
+    "text": "CO2 absorption by oceans and effect on marine life",
+    "relevant_doc_ids": [
+      17
+    ]
+  },
+  {
+    "id": 16,
+    "text": "sentence transformers for semantic similarity",
+    "relevant_doc_ids": [
+      18,
+      4
+    ]
+  },
+  {
+    "id": 17,
+    "text": "role of gut bacteria in human health",
+    "relevant_doc_ids": [
+      19
+    ]
+  },
+  {
+    "id": 18,
+    "text": "dense retrieval vs sparse retrieval for question answering",
+    "relevant_doc_ids": [
+      1,
+      12
+    ]
+  },
+  {
+    "id": 19,
+    "text": "LoRA and parameter-efficient fine-tuning",
+    "relevant_doc_ids": [
+      9
+    ]
+  }
+]
